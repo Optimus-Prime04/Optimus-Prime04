@@ -1,38 +1,27 @@
-name: Update Profile Telemetry
+name: Update Hackatime Card
 
 on:
   schedule:
-    - cron: "0 18 * * 0" # Weekly on Sunday at 18:00 UTC
+    - cron: "0 18 * * 0"
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  update-telemetry:
+  update-hackatime:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
-      - name: Regenerate profile SVG assets
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/generate_profile_assets.py
-
-      - name: Commit updated assets if changed
-        run: |
+      - run: python scripts/generate_profile_assets.py
+      - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if [[ -n "$(git status --porcelain assets/)" ]]; then
             git add assets/
-            git commit -m "chore: refresh GitHub & Hackatime telemetry assets"
+            git commit -m "chore: update Hackatime SVG"
             git push
-          else
-            echo "Telemetry assets are already up to date."
           fi
