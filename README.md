@@ -1,75 +1,153 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080C14,45:102B45,100:00B8D9&height=190&section=header&text=AADHITHYA&fontSize=48&fontColor=EAF6FF&animation=fadeIn&fontAlignY=36&desc=STUDENT%20ENGINEER%20%7C%20SOFTWARE%20DEVELOPER%20%7C%20BUILDER&descSize=14&descAlignY=60" width="100%" />
-
-<a href="https://aadhithya.xyz"><img src="https://img.shields.io/badge/WEBSITE -aadhithya.xyz-101820?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="https://github.com/Optimus-Prime04"><img src="https://img.shields.io/badge/GITHUB-Optimus--Prime04-101820?style=for-the-badge&logo=github&logoColor=white" /></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img alt="Aadhithya — Engineering Dossier" src="./assets/hero-dark.svg" width="100%" />
+</picture>
 
 <br/>
+<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=58C7F3&center=true&vCenter=true&width=760&lines=I+build+software+that+solves+problems.;I+explore+AI%2C+embedded+systems%2C+and+aerospace.;I+learn+by+building%2C+testing%2C+and+iterating." alt="Typing introduction" />
+<a href="https://aadhithya.xyz"><img src="https://img.shields.io/badge/Portfolio-aadhithya.xyz-1f4e9c?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://aadhithya.xyz/research/v5-professional"><img src="https://img.shields.io/badge/Research-TrustGuard_Paper-b4501f?style=flat-square&logo=readthedocs&logoColor=white" alt="TrustGuard Paper" /></a>
+<a href="https://socrates-red.vercel.app"><img src="https://img.shields.io/badge/Live_Lab-SOCRATES_3D-13161b?style=flat-square&logo=nextdotjs&logoColor=white" alt="SOCRATES Live" /></a>
+<a href="https://hackati.me/Optimus-Prime"><img src="https://img.shields.io/badge/Hackatime-Telemetry-13161b?style=flat-square&logo=clockify&logoColor=58C7F3" alt="Hackatime" /></a>
+<a href="mailto:goodaysarecomingsoon@gmail.com"><img src="https://img.shields.io/badge/Email-goodaysarecomingsoon@gmail.com-13161b?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+<a href="https://www.instagram.com/optimus_stark007/"><img src="https://img.shields.io/badge/Instagram-@optimus__stark007-13161b?style=flat-square&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
 
 </div>
 
 ---
 
-## 01 / About
+## 01 / Overview & Focus
 
-I'm **Aadhithya**, a student engineer and developer interested in the intersection of **software, AI, embedded systems, and aerospace**.
+I'm **Aadhithya**, a 15-year-old self-taught student engineer and researcher based in **Tamil Nadu, India**. I work across software, scientific machine learning, AI security, and embedded hardware — taking ideas from first principles to tested prototypes.
 
-I enjoy turning ideas into working systems: understanding the problem, designing a solution, testing assumptions, debugging, and improving the result.
+| Domain | What I Build | Selected Work |
+| :--- | :--- | :--- |
+| **AI Safety & Agents** | Deterministic PDP/PEP authorization, HMAC-SHA256 capabilities & prompt-injection defense | [TrustGuard](https://aadhithya.xyz/research/v5-professional) |
+| **Scientific & Materials ML** | Pre-DFT stoichiometric featurization, conformal uncertainty & physics-informed screening | [MatSynth AI](https://github.com/Optimus-Prime04/MatSynth-AI) |
+| **Interactive 3D & Web** | Socratic AI voice tutoring, live concept graphs & Three.js scientific simulations | [SOCRATES](https://github.com/Optimus-Prime04/SOCRATES) · [Portfolio](https://aadhithya.xyz) |
+| **Aerospace & Embedded** | ESP32 rocket flight computers, IMU flight-stability telemetry & custom PCB prototypes | [ASTRA-1](https://github.com/Optimus-Prime04/ASTRA-1) · [Glider IMU](https://github.com/Optimus-Prime04/IMU-Based-Flight-Stability-Analysis-of-a-Fixed-Wing-Glider) |
 
-- 🔭 Building software products and engineering prototypes.
-- 🛰️ Exploring embedded systems, sensor integration, and telemetry.
-- 🤖 Learning about AI systems, scientific computing, and automation.
-- 🌱 Strengthening my foundations in programming, mathematics, and system design.
-- 🌐 Portfolio: **[aadhithya.xyz](https://aadhithya.xyz)**
+---
 
-## 02 / Technology Stack
+## 02 / Featured Systems & Research
 
-<div align="center">
+<p align="center">
+  <a href="https://github.com/Optimus-Prime04/MatSynth-AI">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-matsynth-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-matsynth-light.svg" />
+      <img alt="MatSynth AI" src="./assets/card-matsynth-dark.svg" width="49%" />
+    </picture>
+  </a>
+  <a href="https://github.com/Optimus-Prime04/SOCRATES">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-socrates-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-socrates-light.svg" />
+      <img alt="SOCRATES 3D Lab" src="./assets/card-socrates-dark.svg" width="49%" />
+    </picture>
+  </a>
+</p>
 
-### Languages
-<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css&theme=dark" alt="Python, C++, JavaScript, HTML, CSS" />
+<p align="center">
+  <a href="https://aadhithya.xyz/research/v5-professional">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-trustguard-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-trustguard-light.svg" />
+      <img alt="TrustGuard Research" src="./assets/card-trustguard-dark.svg" width="49%" />
+    </picture>
+  </a>
+  <a href="https://github.com/Optimus-Prime04/ASTRA-1">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-astra-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-astra-light.svg" />
+      <img alt="ASTRA-1 Flight Computer" src="./assets/card-astra-dark.svg" width="49%" />
+    </picture>
+  </a>
+</p>
 
-### Tools & Platforms
-<img src="https://skillicons.dev/icons?i=git,github,arduino,react,nodejs,vercel,vscode&theme=dark" alt="Git, GitHub, Arduino, React, Node.js, Vercel, VS Code" />
-
-</div>
-
-## 03 / Hackatime Coding Activity
-
-<div align="center">
-
-<a href="https://hackati.me/Optimus-Prime">
-  <img src="https://img.shields.io/badge/HACKATIME-Coding%20Stats-101820?style=for-the-badge&logo=clockify&logoColor=58C7F3" alt="Hackatime coding stats" />
-</a>
+<details>
+<summary><strong>More Shipped Builds &amp; Open Source</strong> — Robotics, Flight Telemetry, Games &amp; Hack Club</summary>
 
 <br/>
 
+| Project | Category | Summary | Links |
+| :--- | :--- | :--- | :--- |
+| **DogHelper.bot** | Robotics & CV | Autonomous guide-dog robot using YOLOv8, MiDaS depth estimation & Raspberry Pi 5 | [Case Study](https://aadhithya.xyz/projects/doghelper-bot) |
+| **Fixed-Wing Glider IMU** | Aerospace Telemetry | Sensor-based real-time inertial stability measurement and analysis for gliders | [Repository](https://github.com/Optimus-Prime04/IMU-Based-Flight-Stability-Analysis-of-a-Fixed-Wing-Glider) |
+| **Every Second Counts** | Game Design (GMTK) | Psychological puzzle game built around false agency and five interactive puzzle stations | [Case Study](https://aadhithya.xyz/projects/every-second-counts) · [Source](https://github.com/Jack-Jacobson/Every-Second-Counts) |
+| **Snailed** | Godot 2D Platformer | Fast-paced "Bounce Back" game jam platformer with shell-bouncing and chasing mechanics | [Repository](https://github.com/Optimus-Prime04/Snailed) |
+| **SOCRATES Live Demo** | EdTech / 3D Labs | Live hosted deployment of the Socratic voice examiner & Three.js science studio | [socrates-red.vercel.app](https://socrates-red.vercel.app) |
+| **Hack Club Ecosystem** | Open Source | Community contributions & forks in the Hack Club teen maker ecosystem | [attend](https://github.com/Optimus-Prime04/attend) · [hackclub](https://github.com/Optimus-Prime04/hackclub) |
+
+</details>
+
+---
+
+## 03 / Coding Telemetry & Activity
+
+<div align="center">
+
 <a href="https://hackati.me/Optimus-Prime">
-  **View my live Hackatime profile →**
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg" />
+    <img alt="GitHub and Hackatime engineering telemetry" src="./assets/telemetry-dark.svg" width="100%" />
+  </picture>
 </a>
 
-Track my coding activity, language breakdown, and project time on Hackatime.
+<sub>Auto-synced from the public GitHub profile &amp; <a href="https://hackati.me/Optimus-Prime">Hackatime</a> via <a href="./scripts/generate_profile_assets.py"><code>scripts/generate_profile_assets.py</code></a>.</sub>
 
 </div>
 
-## 04 / Current Learning
+---
 
-- Embedded sensing and telemetry systems
-- Flight-stability measurement and data analysis
-- AI-assisted software systems
-- Software architecture, testing, and maintainable code
+## 04 / Workbench & Stack
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,cpp,ts,js,nextjs,react,threejs,tailwind,fastapi,arduino,godot,firebase,vercel,git,vscode&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,cpp,ts,js,nextjs,react,threejs,tailwind,fastapi,arduino,godot,firebase,vercel,git,vscode&theme=light" />
+  <img alt="Python, C++, TypeScript, JavaScript, Next.js, React, Three.js, Tailwind CSS, FastAPI, Arduino, Godot, Firebase, Vercel, Git, VS Code" src="https://skillicons.dev/icons?i=py,cpp,ts,js,nextjs,react,threejs,tailwind,fastapi,arduino,godot,firebase,vercel,git,vscode&theme=dark" />
+</picture>
+
+</div>
+
+<br/>
+
+| Layer | Tools & Hardware on My Workbench |
+| :--- | :--- |
+| **AI & Scientific ML** | `Python`, `FastAPI`, `scikit-learn`, `Conformal UQ`, `YOLOv8`, `MiDaS`, `Jupyter` |
+| **Full-Stack & 3D Web** | `TypeScript`, `Next.js`, `React`, `Three.js` / `R3F`, `@xyflow/react`, `Tailwind CSS`, `Firebase`, `Vercel` |
+| **Hardware & Avionics** | `ESP32`, `Raspberry Pi 5`, `C++ / Arduino`, `MPU6050 IMU`, `BMP280 / BME280`, `L298N`, `microSD Logging`, `Custom PCB`, `Fusion CAD` |
+| **Game Dev & Tooling** | `Godot Engine`, `Ruff`, `pytest`, `Vitest`, `Git`, `VS Code` · [Full Workbench →](https://aadhithya.xyz/equipment) |
+
+---
+
+<details>
+<summary><strong>05 / Credentials &amp; Current Exploration</strong> — 51 verified certificates &amp; active research tracks</summary>
+
+<br/>
+
+- **51 Verified Certificates & Badges** — Google Developer (`19`), IBM (`15`), HP Life (`11`), HackerRank (`4`), MATLAB (`1`), and Superhuman AI Academy (`1`) · [Browse Certificates →](https://aadhithya.xyz/certificates)
+- **Active Engineering Tracks** — Out-of-distribution generalization & UQ in computational materials, deterministic capability enforcement for tool-using AI agents, and ASTRA-1 custom PCB v2 with wireless telemetry.
+
+</details>
 
 ---
 
 <div align="center">
 
-### BUILD. EXPERIMENT. ITERATE.
-
-*Turn ideas into real systems.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B8D9,55:102B45,100:080C14&height=100&section=footer" width="100%" />
+<a href="https://aadhithya.xyz">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+    <img alt="Build. Measure. Verify. Ship. — aadhithya.xyz" src="./assets/footer-dark.svg" width="100%" />
+  </picture>
+</a>
 
 </div>
