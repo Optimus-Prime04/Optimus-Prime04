@@ -1,6 +1,6 @@
 ### Aadhithya
 
-15-year-old student in Tamil Nadu, India building software, scientific ML tools, 3D simulations, and embedded hardware.
+15-year-old student in India building software, scientific ML tools, 3D simulations, and embedded hardware.
 
 [aadhithya.xyz](https://aadhithya.xyz) · [Research](https://aadhithya.xyz/research/v5-professional) · [Hackatime](https://hackati.me/Optimus-Prime) · [Email](mailto:goodaysarecomingsoon@gmail.com) · [Instagram](https://www.instagram.com/optimus_stark007/)
 
